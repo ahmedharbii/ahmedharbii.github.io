@@ -1,0 +1,100 @@
+---
+layout: default
+title: Contact | Ahmed Harbi Elsayed
+description: Contact Ahmed Harbi Elsayed about projects, partnerships, business ideas or research.
+keywords: Ahmed Harbi Elsayed, Ahmed Harbi, Contact, Collaboration, Research
+og_title: Contact | Ahmed Harbi Elsayed
+og_description: Reach out to Ahmed Harbi Elsayed about projects, partnerships, business ideas or research in robotics, AI and simulation.
+three: true
+creature: whale
+---
+<!-- JSON-LD Structured Data -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ContactPage",
+  "name": "Contact Ahmed Harbi Elsayed",
+  "url": "https://ahmedharbii.github.io/contact.html",
+  "description": "Contact page for Ahmed Harbi Elsayed, working across robotics, AI and simulation.",
+  "mainEntity": {
+    "@type": "Person",
+    "name": "Ahmed Harbi Elsayed",
+    "url": "https://ahmedharbii.github.io",
+    "sameAs": [
+      "https://github.com/ahmedharbii",
+      "https://linkedin.com/in/ahmedharbii",
+      "https://scholar.google.com/citations?user=JZ3FAx8AAAAJ&hl=en",
+      "https://orcid.org/0009-0007-9094-3238",
+      "https://twitter.com/AhmedHarbii10"
+    ]
+  }
+}
+</script>
+
+<section>
+  <h1 class="fade-in">Contact</h1>
+  <h2 class="fade-in">Get in Touch</h2>
+
+  <div class="contact-info fade-in">
+    <p style="font-size: 1.1rem; margin-bottom: 2rem; color: var(--text-color); opacity: 0.9;">
+      Have a project, a partnership or a business idea in mind? Reach out, also for research or just to say hi!
+    </p>
+
+    <a href="https://linkedin.com/in/ahmedharbii" target="_blank" rel="noopener noreferrer" class="contact-card">
+      <div class="contact-icon">💼</div>
+      <h3>LinkedIn</h3>
+      <p>Connect or send me a message</p>
+    </a>
+
+    <form class="contact-form card" id="contact-form" action="https://splitforms.com/api/submit" method="POST">
+      <input type="hidden" name="access_key" value="f98134f029eb4db8975a573fb54eeccd">
+      <input type="hidden" name="form_loaded_at">
+      <input type="checkbox" name="botcheck" hidden tabindex="-1" autocomplete="off">
+
+      <label for="contact-name">Name</label>
+      <input type="text" id="contact-name" name="name" autocomplete="name" required>
+
+      <label for="contact-email">Your email</label>
+      <input type="email" id="contact-email" name="email" autocomplete="email" required>
+
+      <label for="contact-message">Message</label>
+      <textarea id="contact-message" name="message" rows="5" required></textarea>
+
+      <button type="submit" class="hero-button">Send message</button>
+      <p class="form-status" id="form-status" role="status"></p>
+      <p class="form-note">See the <a href="privacy.html">privacy policy</a> for how your message is handled.</p>
+    </form>
+  </div>
+</section>
+
+<script>
+  // Send the form without leaving the page. Without JavaScript it posts normally.
+  (function () {
+    const form = document.getElementById('contact-form');
+    const status = document.getElementById('form-status');
+    const button = form.querySelector('button');
+    const markReady = () => { form.elements.form_loaded_at.value = Date.now(); };
+    markReady();
+    form.addEventListener('submit', async (event) => {
+      event.preventDefault();
+      if (button.disabled) return;
+      button.disabled = true;
+      status.textContent = 'Sending…';
+      try {
+        const response = await fetch(form.action, {
+          method: 'POST',
+          headers: { Accept: 'application/json' },
+          body: new FormData(form)
+        });
+        const result = await response.json();
+        if (!response.ok || !result.success) throw new Error(result.message);
+        form.reset();
+        markReady();
+        status.textContent = 'Thank you, your message was sent.';
+      } catch (error) {
+        status.textContent = 'Your message could not be sent. Please write to me on LinkedIn.';
+      }
+      button.disabled = false;
+    });
+  })();
+</script>

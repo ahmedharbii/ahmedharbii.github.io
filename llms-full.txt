@@ -1,0 +1,156 @@
+---
+layout: null
+permalink: /llms-full.txt
+sitemap: false
+---
+# Ahmed Harbi Elsayed
+
+> Works across robotics, AI and simulation, from underwater robotics and computer vision to serious games. PhD candidate at Osnabrück University, researching Explainable AI for marine robots.
+
+Source: {{ '/' | absolute_url }}
+Contact: {{ '/contact.html' | absolute_url }}
+Name variants: Ahmed Harbi Elsayed, Ahmed H Elsayed, Ahmed Harbi, Ahmed Elsayed.
+
+## Biography
+
+Ahmed Harbi Elsayed is an engineer who works across robotics, AI and simulation. He has built
+underwater vehicles, a coffee-serving robot, computer vision systems, simulators, and games
+that teach real skills. He is also a PhD candidate in Computer Science at Osnabrück University,
+and his research on Explainable AI makes the decisions of marine robots easier to understand.
+
+He holds an MSc. in Marine and Maritime Intelligent Robotics from a dual-degree program at
+Toulon University (France) and Jaume I University (Spain), where his thesis focused on
+Underwater Multi-Cam Deep SLAM. Prior to that, he earned a BSc. in Electromechanical
+Engineering from Alexandria University, Egypt, graduating with an award-winning project that
+placed 1st in the Technical Design Report at the SAE Aero Design 2018 competition.
+
+He built his first two underwater robots for student competitions in 2016 and 2017, and has since contributed to underwater simulators, autonomous surface vehicles, and
+human-robot collaboration systems, with work published in journals including Scientific Reports
+and the International Journal of Social Robotics.
+
+## Research interests
+
+- Marine and underwater robotics: AUVs, ROVs, autonomous surface vehicles.
+- Computer vision and SLAM: visual odometry, underwater multi-camera deep SLAM.
+- Explainable AI (XAI): interpretable models for aquatic environments.
+- Human-robot collaboration: gesture-based interaction, sign language recognition.
+- Simulation and serious games: Unity-based simulators and games for learning and training.
+
+## Work experience
+{% for job in site.data.experience %}
+- {{ job.role }}, {{ job.meta }}. {{ job.description }}
+{%- endfor %}
+
+## Education
+
+- PhD Candidate in Computer Science, Osnabrück University, Germany (2025 - present).
+- MSc. in Marine and Maritime Intelligent Robotics, Toulon University (France) and Jaume I University (Spain), 2021 - 2023. Thesis: Underwater Multi-Cam Deep SLAM.
+- BSc. in Electromechanical Engineering, Alexandria University, Egypt, 2013 - 2018. Graduation project: RC Aircraft Design and Control, grade Excellent. Awarded Best Mechanical Engineering Graduation Project of the Year (2018) in Egypt, and 1st place in the Technical Design Report at the SAE Aero Design 2018 Competition (Advanced Class) in Van Nuys, California, USA, among 37 universities. Led tail design and conducted the complete CFD analysis on the aircraft.
+
+## Skills
+
+- Core: computer vision, deep learning, SLAM, ROS1/ROS2.
+- Languages: Python, C++, MATLAB.
+- Tools: Unity, Docker, Git, SolidWorks.
+
+## Publications
+{% for pub in site.data.publications %}
+### {{ pub.title }}
+
+- Authors: {{ pub.authors | join: ", " }}
+- Year: {{ pub.year }}
+- Venue: {{ pub.venue_display | default: pub.venue }}
+- URL: {{ pub.url }}
+{% endfor %}
+Full citation record: {{ site.social.scholar }}
+
+## Projects
+
+{% for sim in site.data.simulators %}### {{ sim.title }}
+
+{{ sim.description }}
+Video: {{ '/assets/media/video/' | append: sim.clip | append: '.mp4' | absolute_url }}
+
+{% endfor %}### UnityUWSIM - Underwater Simulator (2023)
+
+A comprehensive underwater simulator built in Unity that served as the competition platform
+for the 2nd MIR Annual Symposium Robotics Challenge at UJI, Spain. The simulator features a
+realistic underwater environment based on the CIRTESU Lab, with BlueROV2, docking stations,
+obstacles, and marine life, for testing autonomous navigation and visual servoing algorithms.
+Code: https://github.com/ahmedharbii/UnityUWSIM
+Video: https://www.youtube.com/watch?v=v4bm29MwCQ8
+
+### Interactive Simulator Framework for XAI
+
+Interactive simulator framework for Explainable AI applications in aquatic environments.
+Related publication: "Interactive Simulator Framework for XAI Applications in Aquatic
+Environments" (2024). Video: https://www.youtube.com/watch?v=jrJs4kzOeGI
+
+### Autonomous Surface Vehicle (ASV) (MSc project, 2022)
+
+Design and programming of an autonomous DDBoat for trajectory following in open water.
+Achievement: 1st place at the MIR Championship, Lac de Guerlédan, France (2022).
+
+### Synthetic Data for AI Training
+
+Training pictures made in a simulator: build the scene, change the water, light and view, mark the
+objects automatically, then train the AI.
+
+### RC Aircraft - Graduation Project (2018)
+
+Design and manufacture of a remotely controlled aircraft as a BSc graduation project. Led tail
+design and conducted the complete CFD analysis for aerodynamic optimization.
+Achievements: Best Engineering Graduation Project of the Year (2018) in Egypt; 1st place in
+the Technical Design Report at the SAE Aero Design 2018 Competition (Advanced Class), competing
+in Van Nuys, California, USA among 37 international universities.
+Video: https://www.youtube.com/watch?v=OFFzbm5mgCk
+
+## Academic service
+
+Conference reviewer (2024 - present) for:
+
+- SGAI International Conference on Artificial Intelligence: 2024, 2025, 2026.
+- European Conference on Modelling and Simulation (ECMS): 2025, 2026.
+
+## Master theses supervised
+{% for thesis in site.data.theses %}
+- "{{ thesis.title }}". {{ thesis.university }}{% if thesis.university_full %} ({{ thesis.university_full }}){% endif %}, {{ thesis.year }}.
+{%- endfor %}
+
+## Volunteering
+
+- Team Member, AIESEC Alexandria, Egypt (November 2015 - February 2017). Contributed to international exchange and leadership development programs.
+- Campus Director (Exchange Participant), AIESEC in Greece, Athens (May 2016 - July 2016). Led campus operations and facilitated cultural exchange programs.
+- English Teacher (Exchange Participant), AIESEC in Mainland China, Guangzhou (June 2015 - August 2015). Taught English and promoted cross-cultural understanding.
+
+## Media and press
+
+"DFKI am Zwischenahner Meer: Otter misst Wasserqualität mit Künstlicher Intelligenz"
+(English: "DFKI at the Zwischenahner Meer: Otter measures water quality with artificial
+intelligence"), Nordwest-Zeitung (NWZonline), September 2026. German-language coverage of the
+DFKI research at the Zwischenahner Meer, where the autonomous OTTER surface vehicle measures
+water quality using artificial intelligence.
+
+- Article: https://www.nwzonline.de/wissenschaft/dfki-am-zwischenahner-meer-otter-misst-wasserqualitaet-mit-kuenstlicher-intelligenz_a_4,3,1867754815.html
+
+"This master's degree addresses pioneering techniques in underwater robotics", Periódico
+Mediterráneo, 31 January 2023. A featured interview covering the path into underwater robotics,
+the EMJMD Marine and Maritime Intelligent Robotics (MIR) master's program, and the future of AI
+in underwater applications.
+
+Quote: "I would recommend this program to someone who is really passionate about underwater
+robotics, as I believe this field can be challenging but incredibly rewarding... The challenges
+one faces in this field can be tough, but they are also what make it so interesting and fun."
+
+- Full interview: https://www.master-mir.eu/interview-of-ahmed-elsayed-mir-student/
+- PDF (Spanish): {{ '/assets/media/press/31-1-2023-PeriodicoMediterraneoCastellon.pdf' | absolute_url }}
+
+## Contact
+
+- LinkedIn: {{ site.social.linkedin }}
+- GitHub: {{ site.social.github }}
+- Google Scholar: {{ site.social.scholar }}
+- ORCID: {{ site.social.orcid }}
+- X / Twitter: {{ site.social.twitter }}
+
+Open to research collaborations, research discussions, and opportunities in robotics and AI.

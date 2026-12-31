@@ -1,0 +1,170 @@
+---
+layout: default
+title: About | Ahmed Harbi Elsayed
+description: Ahmed Harbi Elsayed works across robotics, AI and simulation, with a background in marine robotics, computer vision, SLAM and Explainable AI.
+keywords: Ahmed Harbi Elsayed, Ahmed Harbi, About, Biography, Robotics, Computer Vision, AI, Marine Robotics, SLAM, Simulation, Serious Games
+og_type: profile
+og_title: About Ahmed Harbi Elsayed | Robotics, AI & Simulation
+og_description: Ahmed Harbi Elsayed works across robotics, AI and simulation, with a background in marine robotics, computer vision, SLAM and Explainable AI.
+---
+<!-- JSON-LD Structured Data -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Ahmed Harbi Elsayed",
+  "url": "https://ahmedharbii.github.io/about.html",
+  "image": "https://ahmedharbii.github.io/assets/images/home/profile_pic.jpeg",
+  "jobTitle": "Engineer",
+  "alumniOf": [
+    {
+      "@type": "CollegeOrUniversity",
+      "name": "Toulon University"
+    },
+    {
+      "@type": "CollegeOrUniversity",
+      "name": "Jaume I University"
+    },
+    {
+      "@type": "CollegeOrUniversity",
+      "name": "Alexandria University"
+    }
+  ],
+  "sameAs": [
+    "https://github.com/ahmedharbii",
+    "https://linkedin.com/in/ahmedharbii",
+    "https://scholar.google.com/citations?user=JZ3FAx8AAAAJ&hl=en",
+    "https://orcid.org/0009-0007-9094-3238",
+    "https://twitter.com/AhmedHarbii10"
+  ],
+  "knowsAbout": ["Robotics", "Computer Vision", "Deep Learning", "Marine Robotics", "SLAM", "ROS", "Unity", "Explainable AI", "Simulation", "Serious Games"]
+}
+</script>
+
+<section class="profile-section fade-in">
+  <div class="profile-pic">
+    <img src="/assets/images/home/profile_pic.jpeg" alt="Ahmed Harbi Elsayed">
+  </div>
+  <div class="intro-text">
+    <h1>About Me</h1>
+    <p>I work across robotics, AI and simulation.</p>
+  </div>
+</section>
+
+<section class="fade-in">
+  <h2>Bio</h2>
+  <div class="card">
+    <p>
+      I'm an engineer who likes building things that move, see or teach. I started with underwater robots for
+      student competitions in 2016, and since then I've worked on robots, computer vision and simulators in Egypt,
+      France, Spain, Switzerland and Germany. Today I'm a researcher at DFKI and a PhD candidate at Osnabrück
+      University, where I work on making the decisions of marine robots easier to understand. I also make games
+      that teach real skills, often because I want to learn the skill myself.
+    </p>
+  </div>
+</section>
+
+<section class="fade-in">
+  <h2>Work Experience</h2>
+  <ol class="card timeline">
+{%- for job in site.data.experience %}
+{%- assign place = job.meta | split: " - " %}
+    <li>
+      <h3>{{ job.role }}</h3>
+      <span class="timeline-place">{{ place | join: ", " }}</span>
+      <p>{{ job.description }}</p>
+    </li>
+{%- endfor %}
+  </ol>
+</section>
+
+<section class="fade-in">
+  <h2>Education</h2>
+  <div class="card">
+    <h3>PhD Candidate in Computer Science</h3>
+    <span class="card-meta">Osnabrück University, Germany | 2025 - Present</span>
+  </div>
+  <div class="card">
+    <h3>MSc. in Marine & Maritime Intelligent Robotics</h3>
+    <span class="card-meta">Toulon University (France) & Jaume I University (Spain) | 2021 - 2023</span>
+    <p><strong>Thesis:</strong> Underwater Multi-Cam Deep SLAM</p>
+  </div>
+  <div class="card">
+    <h3>BSc. in Electromechanical Engineering</h3>
+    <span class="card-meta">Alexandria University, Egypt | 2013 - 2018</span>
+    <p><strong>Graduation Project:</strong> RC Aircraft Design & Control | Grade: Excellent</p>
+    <ul class="achievement-list">
+      <li>🏆 <strong>Best Mechanical Engineering Graduation Project of the Year (2018)</strong> in Egypt</li>
+      <li>🥇 <strong>1st Place in Technical Design Report</strong> - SAE Aero Design 2018 Competition (Advanced Class), Van Nuys, California, USA - Among 37 universities</li>
+      <li>Led tail design and conducted complete CFD analysis on the aircraft</li>
+    </ul>
+  </div>
+</section>
+
+<section class="fade-in">
+  <h2>Academic Work</h2>
+  <div class="card-pair">
+    <div class="card">
+      <h3>Conference Reviewer</h3>
+      <ul class="compact-list">
+        <li>
+          SGAI International Conference on Artificial Intelligence
+          <span class="conference-links">
+            <a href="https://www.bcs-sgai.org/ai2024/" target="_blank" rel="noopener noreferrer" class="conference-link">2024</a>
+            <a href="https://www.bcs-sgai.org/ai2025/" target="_blank" rel="noopener noreferrer" class="conference-link">2025</a>
+            <a href="https://www.bcs-sgai.org/ai2026/" target="_blank" rel="noopener noreferrer" class="conference-link">2026</a>
+          </span>
+        </li>
+        <li>
+          European Conference on Modelling and Simulation (ECMS)
+          <span class="conference-links">
+            <a href="https://scs-europe.net/conf/ecms2025/" target="_blank" rel="noopener noreferrer" class="conference-link">2025</a>
+            <a href="https://scs-europe.net/conf/ecms2026/" target="_blank" rel="noopener noreferrer" class="conference-link">2026</a>
+          </span>
+        </li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Master Theses Supervised</h3>
+      <ul class="compact-list">
+{%- for thesis in site.data.theses %}
+        <li>
+          {{ thesis.title }}
+          <span class="compact-meta">{{ thesis.university }}, {{ thesis.year }}</span>
+        </li>
+{%- endfor %}
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="fade-in">
+  <h2>Volunteering</h2>
+  <ul class="card compact-list">
+    <li>
+      <strong>Campus Director</strong>
+      <span class="compact-meta">AIESEC, Athens, Greece, 2016</span>
+    </li>
+    <li>
+      <strong>English Teacher</strong>
+      <span class="compact-meta">AIESEC, Guangzhou, China, 2015</span>
+    </li>
+    <li>
+      <strong>Team Member</strong>
+      <span class="compact-meta">AIESEC, Alexandria, Egypt, 2015 - 2017</span>
+    </li>
+  </ul>
+</section>
+
+<section class="fade-in">
+  <h2>Get in Touch</h2>
+  <div class="card">
+    <p>
+      Have a project, a partnership or a business idea in mind, or want to discuss research?
+      Feel free to reach out via <a href="contact.html">the contact page</a> or connect on
+      <a href="https://linkedin.com/in/ahmedharbii" target="_blank" rel="noopener noreferrer">LinkedIn</a>.
+      You can also explore my <a href="publications.html">publications</a> and
+      <a href="projects.html">projects</a>.
+    </p>
+  </div>
+</section>

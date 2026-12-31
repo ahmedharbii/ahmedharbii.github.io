@@ -1,0 +1,166 @@
+---
+layout: default
+title: Projects | Ahmed Harbi Elsayed
+description: Projects by Ahmed Harbi Elsayed, showcasing work in Robotics, Computer Vision, AI, and Simulation.
+keywords: Ahmed Harbi Elsayed, Ahmed Harbi, Projects, Robotics, Computer Vision, AI, Portfolio
+og_title: Projects | Ahmed Harbi Elsayed
+og_description: Explore the robotics and AI projects of Ahmed Harbi Elsayed.
+---
+<!-- JSON-LD Structured Data -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "name": "Robotics and AI Projects by Ahmed Harbi Elsayed",
+  "url": "https://ahmedharbii.github.io/projects.html",
+  "author": {
+    "@type": "Person",
+    "name": "Ahmed Harbi Elsayed",
+    "url": "https://ahmedharbii.github.io"
+  },
+  "itemListElement": [
+{%- for sim in site.data.simulators %}
+    {
+      "@type": "SoftwareApplication",
+      "position": {{ forloop.index }},
+      "name": {{ sim.title | jsonify }},
+      "description": {{ sim.description | jsonify }},
+      "applicationCategory": "Simulation"
+    },
+{%- endfor %}
+{%- assign n = site.data.simulators.size %}
+    {
+      "@type": "SoftwareApplication",
+      "position": {{ n | plus: 1 }},
+      "name": "UnityUWSIM",
+      "description": "Underwater robot simulator made for a student robotics competition in Spain.",
+      "url": "https://github.com/ahmedharbii/UnityUWSIM",
+      "applicationCategory": "Robotics Simulation"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "position": {{ n | plus: 2 }},
+      "name": "Interactive Simulator Framework for XAI",
+      "description": "Interactive Simulator Framework for XAI Applications in Aquatic Environments.",
+      "applicationCategory": "Robotics Simulation"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "position": {{ n | plus: 3 }},
+      "name": "Autonomous Surface Vehicle (ASV)",
+      "description": "Autonomous DDBoat for trajectory following in open water environments. 1st Place at MIR Championship 2022.",
+      "applicationCategory": "Marine Robotics"
+    }
+  ]
+}
+</script>
+
+<section class="projects">
+  <h1 class="fade-in">Projects</h1>
+  <a href="harbi-lab.html" class="card upcoming-card fade-in">
+    <span class="upcoming-name">Harbi Lab</span>
+    <span class="upcoming-label">Coming soon →</span>
+  </a>
+  <h2 id="simulators" class="fade-in">Simulators & Serious Games</h2>
+
+  <div class="project-grid">
+{%- for sim in site.data.simulators %}
+    <div class="card">
+      <video class="showcase-video" controls muted loop playsinline preload="none"
+        width="960" height="432" poster="/assets/media/video/{{ sim.clip }}.webp" aria-label="{{ sim.alt }}">
+        <source src="/assets/media/video/{{ sim.clip }}.mp4" type="video/mp4">
+      </video>
+      <h3>{{ sim.title }}</h3>
+      <p>{{ sim.description }}</p>
+{%- if sim.page %}
+      <p><a href="{{ sim.page }}" class="publication-link">See the project →</a></p>
+{%- endif %}
+    </div>
+{%- endfor %}
+  </div>
+</section>
+
+<section class="projects">
+  <h2 id="robotics" class="fade-in">Robotics & Research</h2>
+
+  <div class="card">
+    <h3 id="training-pictures">Synthetic Data for AI Training</h3>
+    <p>Training pictures made in a simulator.</p>
+    <ol class="data-pipeline">
+      <li>
+        <img src="/assets/images/projects/data-scene.webp" alt="Simulated seabed with a robot, pipeline and coral reef" width="960" height="540" loading="lazy">
+        <span>Build the scene</span>
+      </li>
+      <li>
+        <img src="/assets/images/projects/data-vary.webp" alt="The same scene in clear, green, dark and blue water" width="960" height="540" loading="lazy">
+        <span>Change the water, light and view</span>
+      </li>
+      <li>
+        <img src="/assets/images/projects/data-label.webp" alt="The scene with the robot, pipeline, rocks and shark outlined and named" width="960" height="540" loading="lazy">
+        <span>Mark the objects automatically</span>
+      </li>
+      <li>
+        <img src="/assets/images/projects/data-set.webp" alt="Many different marked pictures side by side" width="960" height="540" loading="lazy">
+        <span>Train the AI</span>
+      </li>
+    </ol>
+  </div>
+
+  <div class="card">
+    <h3>UnityUWSIM</h3>
+    <span class="card-meta">2023</span>
+    <p>An underwater robot simulator that I made for a student robotics competition in Spain. The teams used it to test how their robot finds its way and docks on its own.</p>
+    <p><a href="https://github.com/ahmedharbii/UnityUWSIM" target="_blank" rel="noopener noreferrer" class="publication-link">View on GitHub →</a></p>
+    <div class="video-container"
+      style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; max-width: 100%; border-radius: 12px; margin-top: 1rem;">
+      <iframe src="https://www.youtube-nocookie.com/embed/v4bm29MwCQ8"
+        style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;" frameborder="0"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3>Understanding AI Decisions Under Water</h3>
+    <p>A simulator that shows why an underwater robot's AI makes the decisions it does.</p>
+    <p><a href="publications.html#interactive-sim-framework">View Related Publication</a></p>
+    <div class="video-container"
+      style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; max-width: 100%; border-radius: 12px; margin-top: 1rem;">
+      <iframe src="https://www.youtube-nocookie.com/embed/jrJs4kzOeGI"
+        style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;" frameborder="0"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3>Self-Driving Boat</h3>
+    <span class="card-meta">MSc Project | 2022</span>
+    <p>A small boat that I programmed to follow a planned route on a lake by itself.</p>
+    <div class="project-achievements">
+      <p><strong>🏆 Achievement:</strong></p>
+      <ul>
+        <li><strong>1st Place</strong> - MIR Championship at Lac de Guerlédan, France (2022)</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3>RC Aircraft - Graduation Project</h3>
+    <span class="card-meta">2018 | Grade: Excellent</span>
+    <p>My team designed and built a remotely controlled aircraft. I led the tail design and ran the airflow simulations.</p>
+    <div class="project-achievements">
+      <ul>
+        <li><strong>Best Mechanical Engineering Graduation Project of the Year (2018)</strong> in Egypt</li>
+        <li><strong>1st Place in Technical Design Report</strong> - SAE Aero Design 2018 (Advanced Class), among 37 universities</li>
+      </ul>
+    </div>
+    <div class="video-container"
+      style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; max-width: 100%; border-radius: 12px; margin-top: 1rem;">
+      <iframe src="https://www.youtube-nocookie.com/embed/OFFzbm5mgCk"
+        style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;" frameborder="0"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </div>
+  </div>
+</section>

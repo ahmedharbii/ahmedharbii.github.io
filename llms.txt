@@ -1,0 +1,60 @@
+---
+layout: null
+permalink: /llms.txt
+sitemap: false
+---
+# Ahmed Harbi Elsayed
+
+> Works across robotics, AI and simulation, from underwater robotics and computer vision to serious games. PhD candidate at Osnabrück University, researching Explainable AI for marine robots. Holds an MSc. in Marine and Maritime Intelligent Robotics from Toulon University (France) and Jaume I University (Spain).
+
+Research areas: marine and underwater robotics (AUVs, ROVs, autonomous surface vehicles), computer vision and SLAM (visual odometry, underwater multi-camera deep SLAM), Explainable AI (XAI) for aquatic environments, human-robot collaboration, and Unity-based simulation and serious games. Works primarily in Python, C++, and MATLAB with ROS1/ROS2, Unity, Docker, and SolidWorks.
+
+Name variants used in publications and across the web: Ahmed Harbi Elsayed, Ahmed H Elsayed, Ahmed Harbi, Ahmed Elsayed.
+
+- Contact: {{ '/contact.html' | absolute_url }}
+- Site: {{ '/' | absolute_url }}
+- Full site content as a single document: {{ '/llms-full.txt' | absolute_url }}
+
+## Pages
+
+- [Home]({{ '/' | absolute_url }}): Overview of the work, a video of the simulators, and press coverage.
+- [About]({{ '/about.html' | absolute_url }}): Biography, work experience, education, academic work and volunteering.
+- [Publications]({{ '/publications.html' | absolute_url }}): Peer-reviewed papers and preprints in robotics, computer vision, and AI.
+- [Projects]({{ '/projects.html' | absolute_url }}): Robotics and AI projects, including underwater simulators, SLAM, and competition entries.
+- [Underwater Robot Simulator]({{ '/underwater-robot-simulator.html' | absolute_url }}): What the simulator is for, what you do in it and what you learn.
+- [Drone Licence Trainer]({{ '/drone-licence-trainer.html' | absolute_url }}): A game for learning the rules of the European A2 drone licence.
+- [Harbi Lab]({{ '/harbi-lab.html' | absolute_url }}): Upcoming project, coming soon.
+- [Contact]({{ '/contact.html' | absolute_url }}): Contact form and LinkedIn for projects, partnerships, business ideas and research.
+
+## Publications
+{% for pub in site.data.publications %}
+- [{{ pub.title }}]({{ pub.url }}): {{ pub.authors | join: ", " }} ({{ pub.year }}). {{ pub.venue_display | default: pub.venue }}.
+{%- endfor %}
+
+## Selected projects
+
+- [Simulators and Serious Games]({{ '/projects.html' | absolute_url }}): An underwater robot simulator, a drone licence trainer, a factory camera simulator, a barista trainer, a seabed mapping simulator, a machine repair trainer, a robot dog simulator and a sword fighting game (2026).
+- [UnityUWSIM - Underwater Simulator](https://github.com/ahmedharbii/UnityUWSIM): Unity underwater simulator based on the CIRTESU Lab environment, featuring BlueROV2, docking stations, obstacles, and marine life. Used as the competition platform for the 2nd MIR Annual Symposium Robotics Challenge at UJI, Spain (2023).
+- [Interactive Simulator Framework for XAI]({{ '/projects.html' | absolute_url }}): Interactive simulator framework for Explainable AI applications in aquatic environments.
+- [Synthetic Data for AI Training]({{ '/projects.html' | absolute_url }}): Computer-generated underwater pictures for training AI.
+- [Autonomous Surface Vehicle (ASV)]({{ '/projects.html' | absolute_url }}): Autonomous DDBoat for open-water trajectory following. 1st place at the MIR Championship, Lac de Guerlédan, France (2022).
+
+## Profiles
+
+- [Google Scholar]({{ site.social.scholar }}): Citation record and full publication list.
+- [ORCID]({{ site.social.orcid }}): Persistent researcher identifier (0009-0007-9094-3238), linking all published work to this author.
+- [GitHub]({{ site.social.github }}): Open-source robotics and computer vision code.
+- [LinkedIn]({{ site.social.linkedin }}): Professional background and updates.
+- [X / Twitter]({{ site.social.twitter }}): Occasional research updates.
+
+## Master theses supervised
+{% for thesis in site.data.theses %}
+- {{ thesis.title }}. {{ thesis.university }}, {{ thesis.year }}.
+{%- endfor %}
+
+## Optional
+
+- [Article: "DFKI am Zwischenahner Meer: Otter misst Wasserqualität mit Künstlicher Intelligenz"](https://www.nwzonline.de/wissenschaft/dfki-am-zwischenahner-meer-otter-misst-wasserqualitaet-mit-kuenstlicher-intelligenz_a_4,3,1867754815.html): Nordwest-Zeitung (NWZonline), September 2026. German-language coverage of DFKI research at the Zwischenahner Meer, where the autonomous OTTER surface vehicle measures water quality using AI.
+- [Interview: "This master's degree addresses pioneering techniques in underwater robotics"](https://www.master-mir.eu/interview-of-ahmed-elsayed-mir-student/): Interview in Periódico Mediterráneo (31 January 2023) on underwater robotics and the EMJMD Marine and Maritime Intelligent Robotics program.
+- [Press PDF (Spanish)]({{ '/assets/media/press/31-1-2023-PeriodicoMediterraneoCastellon.pdf' | absolute_url }}): Scan of the printed Periódico Mediterráneo interview.
+- [Privacy policy]({{ '/privacy.html' | absolute_url }}): How this site handles visitor information.

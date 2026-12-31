@@ -1,0 +1,50 @@
+# Simulators and serious games shown at the top of projects.html and in llms-full.txt.
+#
+# Fields:
+#   title        Card heading
+#   description  What the player does and learns
+#   clip         File name in assets/media/video, without .mp4 / .webp
+#   page         Optional page with more about the project
+#   alt          What the clip shows, for screen readers
+
+- title: Underwater Robot Simulator
+  description: Learn to pilot an underwater robot. Follow a pipeline, close a valve with the robot arm and keep your distance from the whales.
+  clip: underwater-robot
+  page: underwater-robot-simulator.html
+  alt: A green underwater robot above the seabed, then a humpback whale swimming past
+
+- title: Drone Licence Trainer
+  description: I made this game to study for my own drone licence. You fly small jobs around a town, and the exam rules are the rules of the game.
+  clip: drone-trainer
+  page: drone-licence-trainer.html
+  alt: A drone flying over a park, with distance, battery and wind shown on screen
+
+- title: Factory Camera Simulator
+  description: Set up a camera and lights on a factory line and see which faulty packs you catch.
+  clip: machine-vision
+  alt: An inspection camera above a conveyor belt, finding a scratch on a pack of pills
+
+- title: Barista Trainer
+  description: Make an espresso, steam the milk and pour a heart on top. The game shows you what to practise next.
+  clip: barista-trainer
+  alt: Milk being poured into a cup of coffee to form a heart
+
+- title: Seabed Mapping Simulator
+  description: Steer a survey boat and watch the map of the seabed fill in below it. Find the wreck, and hand in a chart that ships can trust.
+  clip: seabed-mapping
+  alt: A red survey boat sailing in straight lines while a coloured map of the seabed appears below it
+
+- title: Machine Repair Trainer
+  description: A packaging line has stopped. Switch it off safely, find the fault and get it running again.
+  clip: machine-repair
+  alt: Gloved hands switching off a machine, locking the switch and testing for voltage
+
+- title: Robot Dog Simulator
+  description: Walk a robot dog around an industrial site, up the stairs and into the warehouse. Stop at each gauge and report the readings that are wrong.
+  clip: robot-dog
+  alt: A red robot dog walking down stairs, into a warehouse and up to a pressure gauge
+
+- title: Sword Fighting Game
+  description: A mobile game with one-on-one duels, using wooden weapons from the Japanese martial arts.
+  clip: sword-fighting
+  alt: Two fighters with wooden swords duelling in front of a sunset
